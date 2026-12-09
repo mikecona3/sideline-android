@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds only: the screen that draws the Play Store feature graphic (started with adb). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity
+            android:name=".debugtools.StoreGraphicActivity"
+            android:exported="true"
+            android:theme="@style/Theme.MyApplication" />
+    </application>
+</manifest>

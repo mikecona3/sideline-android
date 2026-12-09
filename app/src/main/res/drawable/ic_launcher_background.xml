@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    The app icon (the same picture as the iOS app's icon), as the back layer of the adaptive icon.
+    Launchers only promise the middle 72 of the icon's 108 units will show, cropped to their own shape. The picture is shrunk to
+    about 78% so the football and puck are never cut off, and its square edges stay outside the visible area, on matching green.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <color android:color="@color/ic_launcher_green" />
+    </item>
+    <item>
+        <inset
+            android:drawable="@drawable/app_icon_image"
+            android:inset="11%" />
+    </item>
+</layer-list>
